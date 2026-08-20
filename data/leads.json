@@ -1,0 +1,24 @@
+[
+  {
+    "id": "lead-101",
+    "name": "Amit Shah",
+    "phone": "98201 55443",
+    "bhk": "2 BHK",
+    "budget": "₹ 1.5 Cr - 2.5 Cr",
+    "locationPref": "Kandivali West",
+    "projectTitle": "Ruparel Palacio & Skydeck",
+    "timestamp": "2026-08-20T10:15:00.000Z",
+    "status": "Site Visit Fixed"
+  },
+  {
+    "id": "lead-102",
+    "name": "Priya Patel",
+    "phone": "98190 88776",
+    "bhk": "3 BHK",
+    "budget": "₹ 2.5 Cr+",
+    "locationPref": "Kandivali East",
+    "projectTitle": "Godrej Tranquil & Reserve",
+    "timestamp": "2026-08-20T11:45:00.000Z",
+    "status": "New"
+  }
+]
