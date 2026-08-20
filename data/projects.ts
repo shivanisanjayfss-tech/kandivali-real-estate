@@ -165,8 +165,8 @@ export const KANDIVALI_PROJECTS: Project[] = [
 export const BROKER_INFO = {
   name: "Kandivali Real Estate Hub",
   channelPartnerTitle: "Authorized Channel Partner (RERA Approved)",
-  phone: "+91 98765 43210",
-  whatsappNumber: "919876543210", // No plus sign for WhatsApp API link
+  phone: "+91 98198 51973",
+  whatsappNumber: "919819851973", // Direct WhatsApp API link for buyer inquiries
   email: "contact@kandivalirealestate.com",
   officeAddress: "Office 304, Business Park, Near Akurli Metro Station, Kandivali East, Mumbai 400101",
   reraNumber: "A518000998877",
