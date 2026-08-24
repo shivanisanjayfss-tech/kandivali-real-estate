@@ -112,13 +112,6 @@ export default function AdminDashboard() {
           </div>
 
           <div className="flex items-center gap-3">
-            <Link
-              href="/admin/assets"
-              className="bg-slate-800 hover:bg-slate-700 text-amber-400 border border-slate-700 px-3.5 py-2 rounded-lg text-xs font-bold flex items-center gap-1.5 transition-colors"
-            >
-              <Building2 className="w-3.5 h-3.5" />
-              <span>Asset Library</span>
-            </Link>
             <button
               onClick={fetchLeads}
               className="p-2 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors"
