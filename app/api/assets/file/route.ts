@@ -15,13 +15,14 @@ export async function GET(request: NextRequest) {
 
     const decodedPath = decodeURIComponent(relPath);
 
-    // Try both property-assets/ and public/property-assets/
-    let absolutePath = path.resolve(process.cwd(), decodedPath);
+    // Try public/property-assets/ first, then property-assets/
+    let absolutePath = path.resolve(process.cwd(), 'public', decodedPath);
     if (!fs.existsSync(absolutePath)) {
-      absolutePath = path.resolve(process.cwd(), 'public', decodedPath);
+      absolutePath = path.resolve(process.cwd(), decodedPath);
     }
 
     if (!fs.existsSync(absolutePath)) {
+      console.error(`Asset API: File not found for path '${decodedPath}'. Searched: ${absolutePath}`);
       return new NextResponse(`File not found: ${decodedPath}`, { status: 404 });
     }
 
@@ -47,6 +48,7 @@ export async function GET(request: NextRequest) {
       headers: {
         'Content-Type': contentType,
         'Content-Length': stat.size.toString(),
+        'Accept-Ranges': 'bytes',
         'Cache-Control': 'public, max-age=31536000, immutable',
       },
     });
