@@ -71,10 +71,10 @@ export const KANDIVALI_PROJECTS: Project[] = [
       "/property-assets/godrej/video-5.mp4"
     ],
     brochures: [
-      { title: "Godrej Reserve Mini Docket", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/Godrej_Reserve_Mini_Docket-1.pdf" },
-      { title: "Tower 1 Booklet", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/TOWER%201%20Booklet_For%20Print.pdf" },
-      { title: "Tower 2 Booklet", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/T2%20Booklet.pdf" },
-      { title: "3 BHK Titan Jodi Option Plan", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/3%20BED%20TITAN%20JODI%20OPT-1.pdf" }
+      { title: "Godrej Reserve Mini Docket", url: "/property-assets/godrej/mini-docket.pdf" },
+      { title: "Tower 1 Booklet", url: "/property-assets/godrej/tower1-booklet.pdf" },
+      { title: "Tower 2 Booklet", url: "/property-assets/godrej/tower2-booklet.pdf" },
+      { title: "3 BHK Titan Jodi Option Plan", url: "/property-assets/godrej/titan-jodi-plan.pdf" }
     ],
     highlights: [
       "18.6 Acres Freehold Land near Western Express Highway",
@@ -157,8 +157,8 @@ export const KANDIVALI_PROJECTS: Project[] = [
       "/property-assets/shapoorji/img-1.jpg"
     ],
     brochures: [
-      { title: "Shapoorji Pallonji 3 BHK Floor Plan", url: "/api/assets/file?path=property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/Floor%20Plan%203BHK.pdf" },
-      { title: "SPRE Kandivali Opportunity Document (Rev)", url: "/api/assets/file?path=property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/SPRE%20Kandivali%20-%20Opp%20Doc%20(Rev).pdf" }
+      { title: "Shapoorji Pallonji 3 BHK Floor Plan", url: "/property-assets/shapoorji/floor-plan-3bhk.pdf" },
+      { title: "SPRE Kandivali Opportunity Document (Rev)", url: "/property-assets/shapoorji/opportunity-doc.pdf" }
     ],
     highlights: [
       "Rare high-rise sanctuary in heart of Thakur Village",
