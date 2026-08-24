@@ -8,19 +8,19 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import LeadModal from '@/components/LeadModal';
 import { KANDIVALI_PROJECTS, BROKER_INFO } from '@/data/projects';
-import { MapPin, Building, Calendar, CheckCircle2, MessageSquare, Phone, ArrowLeft, ShieldCheck, Download } from 'lucide-react';
+import { MapPin, Building, Calendar, CheckCircle2, MessageSquare, Phone, ArrowLeft, ShieldCheck, Download, Video, Image as ImageIcon, FileText, Play } from 'lucide-react';
 
 export default function ProjectDetailPage() {
   const params = useParams();
   const slug = params?.slug as string;
 
   const [modalOpen, setModalOpen] = useState(false);
-  const [selectedFloorPlan, setSelectedFloorPlan] = useState<string | null>(null);
+  const [activeImage, setActiveImage] = useState<string | null>(null);
 
   const project = KANDIVALI_PROJECTS.find((p) => p.slug === slug) || KANDIVALI_PROJECTS[0];
 
   const handleWhatsApp = () => {
-    const message = encodeURIComponent(`Hi, I am viewing details of *${project.title}* on your website. Please share the complete price list and payment plan.`);
+    const message = encodeURIComponent(`Hi, I am viewing details of *${project.title}* on your website. Please share the complete price list, video tour, and PDF brochures.`);
     window.open(`https://wa.me/${BROKER_INFO.whatsappNumber}?text=${message}`, '_blank');
   };
 
@@ -34,7 +34,7 @@ export default function ProjectDetailPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <Link href="/" className="inline-flex items-center gap-2 text-xs font-semibold text-amber-400 hover:underline">
             <ArrowLeft className="w-4 h-4" />
-            <span>Back to All Kandivali Projects</span>
+            <span>Back to All Projects</span>
           </Link>
           <span className="text-xs text-slate-400 font-mono">MahaRERA: {project.reraId}</span>
         </div>
@@ -73,7 +73,7 @@ export default function ProjectDetailPage() {
               className="flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-3 rounded-xl text-sm transition-colors"
             >
               <MessageSquare className="w-4 h-4 fill-white" />
-              <span>Get Brochure on WhatsApp</span>
+              <span>Get Details on WhatsApp</span>
             </button>
             <button
               onClick={() => setModalOpen(true)}
@@ -85,32 +85,118 @@ export default function ProjectDetailPage() {
           </div>
         </div>
 
-        {/* Image Showcase */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="md:col-span-2 relative h-80 sm:h-[420px] rounded-2xl overflow-hidden border border-slate-200 shadow-md">
-            <Image
-              src={project.heroImage}
-              alt={project.title}
-              fill
-              className="object-cover"
-              priority
-            />
-          </div>
-          <div className="space-y-4 hidden md:block">
-            {project.images.slice(0, 2).map((img, idx) => (
-              <div key={idx} className="relative h-[200px] rounded-2xl overflow-hidden border border-slate-200 shadow-sm">
-                <Image
-                  src={img}
-                  alt={`${project.title} showcase ${idx}`}
-                  fill
-                  className="object-cover"
-                />
-              </div>
-            ))}
-          </div>
+        {/* Hero Showcase */}
+        <div className="relative h-80 sm:h-[420px] rounded-2xl overflow-hidden border border-slate-200 shadow-md">
+          <Image
+            src={project.heroImage}
+            alt={project.title}
+            fill
+            className="object-cover"
+            priority
+          />
         </div>
 
-        {/* Project Highlights & Specifications */}
+        {/* Official Client Photo Gallery */}
+        {project.images && project.images.length > 0 && (
+          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+            <div className="flex items-center gap-2 border-b border-slate-100 pb-3">
+              <ImageIcon className="w-5 h-5 text-amber-600" />
+              <h3 className="text-xl font-bold text-slate-900">
+                Official Site Photos & Images ({project.images.length})
+              </h3>
+            </div>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+              {project.images.map((img, idx) => (
+                <div
+                  key={idx}
+                  onClick={() => setActiveImage(img)}
+                  className="relative h-44 rounded-xl overflow-hidden border border-slate-200 shadow-sm cursor-pointer group bg-slate-100"
+                >
+                  <Image
+                    src={img}
+                    alt={`${project.title} photo ${idx + 1}`}
+                    fill
+                    className="object-cover group-hover:scale-110 transition-transform duration-300"
+                  />
+                  <div className="absolute inset-0 bg-slate-900/20 group-hover:bg-slate-900/40 transition-colors flex items-center justify-center">
+                    <span className="text-xs bg-slate-900/80 text-white px-2.5 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity">
+                      View Full
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Official Client Video Tours */}
+        {project.videos && project.videos.length > 0 && (
+          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+            <div className="flex items-center gap-2 border-b border-slate-100 pb-3">
+              <Video className="w-5 h-5 text-emerald-600" />
+              <h3 className="text-xl font-bold text-slate-900">
+                Project Video Tours & Walkthroughs ({project.videos.length})
+              </h3>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {project.videos.map((vid, idx) => (
+                <div key={idx} className="bg-slate-900 rounded-xl overflow-hidden border border-slate-800 shadow-md">
+                  <video
+                    controls
+                    preload="metadata"
+                    className="w-full h-64 bg-black object-contain"
+                    src={vid}
+                  />
+                  <div className="p-3 bg-slate-900 text-xs text-slate-300 font-semibold flex items-center justify-between">
+                    <span>Project Video Tour #{idx + 1}</span>
+                    <a
+                      href={vid}
+                      download
+                      className="text-amber-400 hover:underline inline-flex items-center gap-1"
+                    >
+                      <Download className="w-3.5 h-3.5" /> Download MP4
+                    </a>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Official PDF Brochures */}
+        {project.brochures && project.brochures.length > 0 && (
+          <div className="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-4">
+            <div className="flex items-center gap-2 border-b border-slate-100 pb-3">
+              <FileText className="w-5 h-5 text-amber-600" />
+              <h3 className="text-xl font-bold text-slate-900">
+                Official PDF Brochures & Booklets ({project.brochures.length})
+              </h3>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {project.brochures.map((doc, idx) => (
+                <div key={idx} className="flex items-center justify-between p-4 bg-slate-50 border border-slate-200 rounded-xl">
+                  <div className="flex items-center gap-3">
+                    <FileText className="w-8 h-8 text-amber-700 flex-shrink-0" />
+                    <div>
+                      <div className="font-bold text-slate-900 text-sm">{doc.title}</div>
+                      <div className="text-xs text-slate-500">Official PDF Booklet</div>
+                    </div>
+                  </div>
+                  <a
+                    href={doc.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold px-3.5 py-2 rounded-lg transition-colors"
+                  >
+                    <Download className="w-3.5 h-3.5" /> View PDF
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Highlights & Floor Plans */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           
           <div className="lg:col-span-2 space-y-8">
@@ -221,6 +307,23 @@ export default function ProjectDetailPage() {
         </div>
 
       </main>
+
+      {/* Lightbox Image Modal */}
+      {activeImage && (
+        <div
+          onClick={() => setActiveImage(null)}
+          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 cursor-pointer"
+        >
+          <div className="relative max-w-4xl max-h-[90vh] w-full h-full">
+            <Image
+              src={activeImage}
+              alt="Full Preview"
+              fill
+              className="object-contain"
+            />
+          </div>
+        </div>
+      )}
 
       <Footer />
 

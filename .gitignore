@@ -25,3 +25,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# scratch temp
+scratch/
+scripts/
+
+# media & large client files
+*.mp4
+*.rar
+*.zip
+*.pdf
+Vinay Bhai/
+property-assets/

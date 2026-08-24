@@ -32,9 +32,6 @@ export default function ProjectCard({ project, onOpenModal }: ProjectCardProps) 
         
         {/* Badges */}
         <div className="absolute top-3 left-3 flex flex-wrap gap-2">
-          <span className="bg-slate-900/90 text-amber-400 border border-amber-500/30 text-xs font-bold px-3 py-1 rounded-full shadow-md">
-            {project.region}
-          </span>
           {project.isNewLaunch && (
             <span className="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">
               New Launch
@@ -93,31 +90,51 @@ export default function ProjectCard({ project, onOpenModal }: ProjectCardProps) 
               </li>
             ))}
           </ul>
+          {/* Asset Count Badges */}
+          <div className="flex flex-wrap gap-2 pt-2 text-[11px] font-semibold text-slate-600">
+            {project.images && project.images.length > 0 && (
+              <span className="bg-amber-50 text-amber-900 border border-amber-200 px-2.5 py-1 rounded-md">
+                📷 {project.images.length} Photos
+              </span>
+            )}
+            {project.videos && project.videos.length > 0 && (
+              <span className="bg-emerald-50 text-emerald-900 border border-emerald-200 px-2.5 py-1 rounded-md">
+                🎥 {project.videos.length} Videos
+              </span>
+            )}
+            {project.brochures && project.brochures.length > 0 && (
+              <span className="bg-sky-50 text-sky-900 border border-sky-200 px-2.5 py-1 rounded-md">
+                📄 {project.brochures.length} PDF Booklets
+              </span>
+            )}
+          </div>
         </div>
 
         {/* Action Buttons */}
-        <div className="pt-4 border-t border-slate-100 flex items-center gap-2">
-          <button
-            onClick={handleWhatsApp}
-            className="flex-1 flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 px-3 rounded-lg text-xs transition-colors"
-          >
-            <MessageSquare className="w-3.5 h-3.5 fill-white" />
-            <span>Brochure</span>
-          </button>
-          <button
-            onClick={() => onOpenModal(project.title)}
-            className="flex-1 flex items-center justify-center gap-1.5 gold-gradient hover:opacity-90 text-slate-950 font-bold py-2.5 px-3 rounded-lg text-xs transition-opacity shadow-sm"
-          >
-            <Phone className="w-3.5 h-3.5" />
-            <span>Site Visit</span>
-          </button>
+        <div className="pt-4 border-t border-slate-100 space-y-2">
           <Link
             href={`/projects/${project.slug}`}
-            className="p-2.5 text-slate-500 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors"
-            title="View Details"
+            className="w-full flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-colors shadow-sm"
           >
-            <ArrowRight className="w-4 h-4" />
+            <span>View All Photos, Videos & Full Details</span>
+            <ArrowRight className="w-3.5 h-3.5" />
           </Link>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={handleWhatsApp}
+              className="flex-1 flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 px-3 rounded-lg text-xs transition-colors"
+            >
+              <MessageSquare className="w-3.5 h-3.5 fill-white" />
+              <span>Brochure</span>
+            </button>
+            <button
+              onClick={() => onOpenModal(project.title)}
+              className="flex-1 flex items-center justify-center gap-1.5 gold-gradient hover:opacity-90 text-slate-950 font-bold py-2.5 px-3 rounded-lg text-xs transition-opacity shadow-sm"
+            >
+              <Phone className="w-3.5 h-3.5" />
+              <span>Site Visit</span>
+            </button>
+          </div>
         </div>
 
       </div>

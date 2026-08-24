@@ -10,6 +10,8 @@ import LeadModal from '@/components/LeadModal';
 import { KANDIVALI_PROJECTS } from '@/data/projects';
 import { Building2, Award, PhoneCall, Sparkles, MapPin, CheckCircle } from 'lucide-react';
 
+import ProjectAssetExplorer from '@/components/ProjectAssetExplorer';
+
 export default function HomePage() {
   const [selectedRegion, setSelectedRegion] = useState('All');
   const [selectedBhk, setSelectedBhk] = useState('All');
@@ -23,9 +25,13 @@ export default function HomePage() {
 
   // Filter projects
   const filteredProjects = KANDIVALI_PROJECTS.filter((proj) => {
-    const regionMatch = selectedRegion === 'All' || proj.region === selectedRegion;
+    const projectMatch =
+      selectedRegion === 'All' ||
+      proj.region === selectedRegion ||
+      proj.title.toLowerCase().includes(selectedRegion.toLowerCase()) ||
+      proj.developer.toLowerCase().includes(selectedRegion.toLowerCase());
     const bhkMatch = selectedBhk === 'All' || proj.bhkOptions.some((bhk) => bhk.includes(selectedBhk));
-    return regionMatch && bhkMatch;
+    return projectMatch && bhkMatch;
   });
 
   return (
@@ -61,19 +67,25 @@ export default function HomePage() {
             </p>
           </div>
 
-          {/* Quick Filter Tabs */}
+          {/* Quick Project Filter Tabs */}
           <div className="flex flex-wrap gap-2 text-xs font-semibold">
-            {['All', 'Kandivali East', 'Kandivali West'].map((reg) => (
+            {[
+              { label: 'All Projects', value: 'All' },
+              { label: 'Godrej Reserve', value: 'Godrej' },
+              { label: 'Mahindra Vista', value: 'Mahindra' },
+              { label: 'Shapoorji Pallonji', value: 'Shapoorji' },
+              { label: 'UK Realty', value: 'UK Realty' }
+            ].map((tab) => (
               <button
-                key={reg}
-                onClick={() => setSelectedRegion(reg)}
+                key={tab.value}
+                onClick={() => setSelectedRegion(tab.value)}
                 className={`px-4 py-2 rounded-lg border transition-all ${
-                  selectedRegion === reg
-                    ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+                  selectedRegion === tab.value
+                    ? 'bg-slate-900 text-white border-slate-900 shadow-sm font-bold'
                     : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100'
                 }`}
               >
-                {reg}
+                {tab.label}
               </button>
             ))}
           </div>
