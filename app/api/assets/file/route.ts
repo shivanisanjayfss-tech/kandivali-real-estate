@@ -13,14 +13,12 @@ export async function GET(request: NextRequest) {
       return new NextResponse('Path parameter missing', { status: 400 });
     }
 
-    // Decode and resolve absolute filepath safely
     const decodedPath = decodeURIComponent(relPath);
-    const absolutePath = path.resolve(process.cwd(), decodedPath);
-    const rootPath = path.resolve(process.cwd());
 
-    // Security check: ensure path stays inside workspace
-    if (!absolutePath.startsWith(rootPath)) {
-      return new NextResponse('Access denied', { status: 403 });
+    // Try both property-assets/ and public/property-assets/
+    let absolutePath = path.resolve(process.cwd(), decodedPath);
+    if (!fs.existsSync(absolutePath)) {
+      absolutePath = path.resolve(process.cwd(), 'public', decodedPath);
     }
 
     if (!fs.existsSync(absolutePath)) {
@@ -42,14 +40,14 @@ export async function GET(request: NextRequest) {
     else if (ext === '.mp4') contentType = 'video/mp4';
     else if (ext === '.pdf') contentType = 'application/pdf';
 
-    const fileStream = fs.readFileSync(absolutePath);
+    const fileBuffer = fs.readFileSync(absolutePath);
 
-    return new NextResponse(fileStream, {
+    return new NextResponse(fileBuffer, {
       status: 200,
       headers: {
         'Content-Type': contentType,
         'Content-Length': stat.size.toString(),
-        'Cache-Control': 'public, max-age=3600, must-revalidate',
+        'Cache-Control': 'public, max-age=31536000, immutable',
       },
     });
   } catch (err: any) {
