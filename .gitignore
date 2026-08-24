@@ -31,7 +31,6 @@ scratch/
 scripts/
 
 # media & large client files
-*.mp4
 *.rar
 *.zip
 *.pdf

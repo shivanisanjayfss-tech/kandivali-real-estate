@@ -147,12 +147,12 @@ export default function ProjectDetailPage() {
                     controls
                     preload="metadata"
                     className="w-full h-64 bg-black object-contain"
-                    src={vid}
+                    src={decodeURIComponent(vid)}
                   />
                   <div className="p-3 bg-slate-900 text-xs text-slate-300 font-semibold flex items-center justify-between">
                     <span>Project Video Tour #{idx + 1}</span>
                     <a
-                      href={vid}
+                      href={decodeURIComponent(vid)}
                       download
                       className="text-amber-400 hover:underline inline-flex items-center gap-1"
                     >

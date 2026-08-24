@@ -64,11 +64,11 @@ export const KANDIVALI_PROJECTS: Project[] = [
       "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM.jpeg"
     ],
     videos: [
-      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.16%20PM.mp4",
-      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.16%20PM%20(1).mp4",
-      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.17%20PM.mp4",
-      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.18%20PM.mp4",
-      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.18%20PM%20(2).mp4"
+      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.16%20PM.mp4",
+      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.16%20PM%20(1).mp4",
+      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.17%20PM.mp4",
+      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.18%20PM.mp4",
+      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.18%20PM%20(2).mp4"
     ],
     brochures: [
       { title: "Godrej Reserve Mini Docket", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/Godrej_Reserve_Mini_Docket-1.pdf" },
@@ -121,7 +121,7 @@ export const KANDIVALI_PROJECTS: Project[] = [
       "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.05%20PM%20(1).jpeg"
     ],
     videos: [
-      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Video%202026-08-22%20at%204.02.06%20PM.mp4"
+      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Video%202026-08-22%20at%204.02.06%20PM.mp4"
     ],
     highlights: [
       "10 Acres Freehold Land | Iconic G+6+33 Luxury Towers",
