@@ -15,10 +15,14 @@ export async function GET(request: NextRequest) {
 
     const decodedPath = decodeURIComponent(relPath);
 
-    // Try public/property-assets/ first, then property-assets/
+    // Try public/property-assets/ first, then property-assets/, then fallback without Images & Videos/
     let absolutePath = path.resolve(process.cwd(), 'public', decodedPath);
     if (!fs.existsSync(absolutePath)) {
       absolutePath = path.resolve(process.cwd(), decodedPath);
+    }
+    if (!fs.existsSync(absolutePath)) {
+      const altPath = decodedPath.replace(/Images %26 Videos[\/\\]|Images & Videos[\/\\]/g, '');
+      absolutePath = path.resolve(process.cwd(), altPath);
     }
 
     if (!fs.existsSync(absolutePath)) {
