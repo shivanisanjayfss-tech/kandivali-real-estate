@@ -55,26 +55,26 @@ export const KANDIVALI_PROJECTS: Project[] = [
     carpetArea: "1470 - 2000+ sq.ft.",
     possessionDate: "June 2030",
     reraId: BROKER_INFO.reraNumber, // A51700030731
-    heroImage: "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(1).jpeg",
+    heroImage: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(1).jpeg",
     images: [
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(1).jpeg",
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(2).jpeg",
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.15%20PM.jpeg",
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.16%20PM.jpeg",
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM.jpeg"
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(1).jpeg",
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(2).jpeg",
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.15%20PM.jpeg",
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.16%20PM.jpeg",
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM.jpeg"
     ],
     videos: [
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.16%20PM.mp4",
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.16%20PM%20(1).mp4",
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.17%20PM.mp4",
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.18%20PM.mp4",
-      "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.18%20PM%20(2).mp4"
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.16%20PM.mp4",
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.16%20PM%20(1).mp4",
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.17%20PM.mp4",
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.18%20PM.mp4",
+      "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Video%202026-08-21%20at%203.01.18%20PM%20(2).mp4"
     ],
     brochures: [
-      { title: "Godrej Reserve Mini Docket", url: "/property-assets/Godrej_Reserve/Images%20%26%20Videos/Godrej_Reserve_Mini_Docket-1.pdf" },
-      { title: "Tower 1 Booklet", url: "/property-assets/Godrej_Reserve/Images%20%26%20Videos/TOWER%201%20Booklet_For%20Print.pdf" },
-      { title: "Tower 2 Booklet", url: "/property-assets/Godrej_Reserve/Images%20%26%20Videos/T2%20Booklet.pdf" },
-      { title: "3 BHK Titan Jodi Option Plan", url: "/property-assets/Godrej_Reserve/Images%20%26%20Videos/3%20BED%20TITAN%20JODI%20OPT-1.pdf" }
+      { title: "Godrej Reserve Mini Docket", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/Godrej_Reserve_Mini_Docket-1.pdf" },
+      { title: "Tower 1 Booklet", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/TOWER%201%20Booklet_For%20Print.pdf" },
+      { title: "Tower 2 Booklet", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/T2%20Booklet.pdf" },
+      { title: "3 BHK Titan Jodi Option Plan", url: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/3%20BED%20TITAN%20JODI%20OPT-1.pdf" }
     ],
     highlights: [
       "18.6 Acres Freehold Land near Western Express Highway",
@@ -85,8 +85,8 @@ export const KANDIVALI_PROJECTS: Project[] = [
     ],
     amenities: ["Swimming Pool", "Clubhouse", "Sky Lounge", "Gymnasium", "Kids Play Area", "Squash Court", "EV Charging"],
     floorPlans: [
-      { bhk: "3 BHK Grand", area: "1470 sq.ft.", price: "₹ 5.95 Cr*", image: "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(1).jpeg" },
-      { bhk: "4 BHK Royal Titan", area: "2000+ sq.ft.", price: "₹ 7.95 Cr*", image: "/property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(2).jpeg" }
+      { bhk: "3 BHK Grand", area: "1470 sq.ft.", price: "₹ 5.95 Cr*", image: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(1).jpeg" },
+      { bhk: "4 BHK Royal Titan", area: "2000+ sq.ft.", price: "₹ 7.95 Cr*", image: "/api/assets/file?path=property-assets/Godrej_Reserve/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%203.01.17%20PM%20(2).jpeg" }
     ],
     isFeatured: true,
     isNewLaunch: true
@@ -105,23 +105,23 @@ export const KANDIVALI_PROJECTS: Project[] = [
     carpetArea: "432 - 1624 sq.ft.",
     possessionDate: "June 2031",
     reraId: BROKER_INFO.reraNumber, // A51700030731
-    heroImage: "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM.jpeg",
+    heroImage: "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM.jpeg",
     images: [
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM.jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM%20(1).jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM%20(2).jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.03%20PM.jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.03%20PM%20(1).jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.03%20PM%20(2).jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.04%20PM.jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.04%20PM%20(1).jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.04%20PM%20(2).jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.04%20PM%20(3).jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.05%20PM.jpeg",
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.05%20PM%20(1).jpeg"
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM.jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM%20(1).jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM%20(2).jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.03%20PM.jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.03%20PM%20(1).jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.03%20PM%20(2).jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.04%20PM.jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.04%20PM%20(1).jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.04%20PM%20(2).jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.04%20PM%20(3).jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.05%20PM.jpeg",
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.05%20PM%20(1).jpeg"
     ],
     videos: [
-      "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Video%202026-08-22%20at%204.02.06%20PM.mp4"
+      "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Video%202026-08-22%20at%204.02.06%20PM.mp4"
     ],
     highlights: [
       "10 Acres Freehold Land | Iconic G+6+33 Luxury Towers",
@@ -132,8 +132,8 @@ export const KANDIVALI_PROJECTS: Project[] = [
     ],
     amenities: ["Biophilic Clubhouse", "Infinity Pool", "Landscaped Podium", "Gymnasium", "Kids Play Area"],
     floorPlans: [
-      { bhk: "1 BHK Compact", area: "432 sq.ft.", price: "₹ 1.46 Cr*", image: "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM.jpeg" },
-      { bhk: "2 BHK Luxury", area: "600 sq.ft.", price: "₹ 2.12 Cr*", image: "/property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.03%20PM.jpeg" }
+      { bhk: "1 BHK Compact", area: "432 sq.ft.", price: "₹ 1.46 Cr*", image: "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.02%20PM.jpeg" },
+      { bhk: "2 BHK Luxury", area: "600 sq.ft.", price: "₹ 2.12 Cr*", image: "/api/assets/file?path=property-assets/Mahindra%20Vista/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.44.03%20PM.jpeg" }
     ],
     isFeatured: true,
     isNewLaunch: true
@@ -152,13 +152,13 @@ export const KANDIVALI_PROJECTS: Project[] = [
     carpetArea: "1320 - 1600 sq.ft.",
     possessionDate: "December 2028",
     reraId: BROKER_INFO.reraNumber, // A51700030731
-    heroImage: "/property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.10.36%20PM.jpeg",
+    heroImage: "/api/assets/file?path=property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.10.36%20PM.jpeg",
     images: [
-      "/property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.10.36%20PM.jpeg"
+      "/api/assets/file?path=property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.10.36%20PM.jpeg"
     ],
     brochures: [
-      { title: "Shapoorji Pallonji 3 BHK Floor Plan", url: "/property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/Floor%20Plan%203BHK.pdf" },
-      { title: "SPRE Kandivali Opportunity Document (Rev)", url: "/property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/SPRE%20Kandivali%20-%20Opp%20Doc%20(Rev).pdf" }
+      { title: "Shapoorji Pallonji 3 BHK Floor Plan", url: "/api/assets/file?path=property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/Floor%20Plan%203BHK.pdf" },
+      { title: "SPRE Kandivali Opportunity Document (Rev)", url: "/api/assets/file?path=property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/SPRE%20Kandivali%20-%20Opp%20Doc%20(Rev).pdf" }
     ],
     highlights: [
       "Rare high-rise sanctuary in heart of Thakur Village",
@@ -169,7 +169,7 @@ export const KANDIVALI_PROJECTS: Project[] = [
     ],
     amenities: ["Grand Podium", "Sky Lounge", "Infinity Edge Pool", "Banquet Hall", "Tennis Court", "Mini Theatre"],
     floorPlans: [
-      { bhk: "3 BHK Exclusive", area: "1320 sq.ft.", price: "₹ 4.35 Cr*", image: "/property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.10.36%20PM.jpeg" }
+      { bhk: "3 BHK Exclusive", area: "1320 sq.ft.", price: "₹ 4.35 Cr*", image: "/api/assets/file?path=property-assets/Shapoorji%20Pallonji/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%204.10.36%20PM.jpeg" }
     ],
     isFeatured: true,
     isNewLaunch: true
@@ -188,12 +188,12 @@ export const KANDIVALI_PROJECTS: Project[] = [
     carpetArea: "450 - 700+ sq.ft.",
     possessionDate: "December 2027",
     reraId: BROKER_INFO.reraNumber, // A51700030731
-    heroImage: "/property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.14%20PM.jpeg",
+    heroImage: "/api/assets/file?path=property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.14%20PM.jpeg",
     images: [
-      "/property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.14%20PM.jpeg",
-      "/property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.13%20PM.jpeg",
-      "/property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.13%20PM%20(1).jpeg",
-      "/property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.14%20PM%20(1).jpeg"
+      "/api/assets/file?path=property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.14%20PM.jpeg",
+      "/api/assets/file?path=property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.13%20PM.jpeg",
+      "/api/assets/file?path=property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.13%20PM%20(1).jpeg",
+      "/api/assets/file?path=property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.14%20PM%20(1).jpeg"
     ],
     highlights: [
       "Full-depth private decks with panoramic green forest views",
@@ -203,7 +203,7 @@ export const KANDIVALI_PROJECTS: Project[] = [
     ],
     amenities: ["Private Decks", "Rooftop Garden", "Fitness Center", "Co-working Lounge", "24/7 Security"],
     floorPlans: [
-      { bhk: "1 BHK Deck Flat", area: "450 sq.ft.", price: "₹ 1.19 Cr*", image: "/property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.14%20PM.jpeg" }
+      { bhk: "1 BHK Deck Flat", area: "450 sq.ft.", price: "₹ 1.19 Cr*", image: "/api/assets/file?path=property-assets/UK%20Reality/Images%20%26%20Videos/WhatsApp%20Image%202026-08-21%20at%202.31.14%20PM.jpeg" }
     ],
     isFeatured: true,
     isNewLaunch: true
