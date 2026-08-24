@@ -10,8 +10,6 @@ import LeadModal from '@/components/LeadModal';
 import { KANDIVALI_PROJECTS } from '@/data/projects';
 import { Building2, Award, PhoneCall, Sparkles, MapPin, CheckCircle } from 'lucide-react';
 
-import ProjectAssetExplorer from '@/components/ProjectAssetExplorer';
-
 export default function HomePage() {
   const [selectedRegion, setSelectedRegion] = useState('All');
   const [selectedBhk, setSelectedBhk] = useState('All');
