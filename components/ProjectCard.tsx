@@ -23,7 +23,7 @@ export default function ProjectCard({ project, onOpenModal }: ProjectCardProps) 
       {/* Image Container */}
       <div className="relative h-64 w-full bg-slate-100 overflow-hidden">
         <Image
-          src={decodeURIComponent(project.heroImage)}
+          src={project.heroImage}
           alt={project.title}
           fill
           unoptimized

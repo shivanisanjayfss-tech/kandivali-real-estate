@@ -88,7 +88,7 @@ export default function ProjectDetailPage() {
         {/* Hero Showcase */}
         <div className="relative h-80 sm:h-[420px] rounded-2xl overflow-hidden border border-slate-200 shadow-md">
           <Image
-            src={decodeURIComponent(project.heroImage)}
+            src={project.heroImage}
             alt={project.title}
             fill
             unoptimized
@@ -114,7 +114,7 @@ export default function ProjectDetailPage() {
                   className="relative h-44 rounded-xl overflow-hidden border border-slate-200 shadow-sm cursor-pointer group bg-slate-100"
                 >
                   <Image
-                    src={decodeURIComponent(img)}
+                    src={img}
                     alt={`${project.title} photo ${idx + 1}`}
                     fill
                     unoptimized
@@ -147,12 +147,12 @@ export default function ProjectDetailPage() {
                     controls
                     preload="metadata"
                     className="w-full h-64 bg-black object-contain"
-                    src={decodeURIComponent(vid)}
+                    src={vid}
                   />
                   <div className="p-3 bg-slate-900 text-xs text-slate-300 font-semibold flex items-center justify-between">
                     <span>Project Video Tour #{idx + 1}</span>
                     <a
-                      href={decodeURIComponent(vid)}
+                      href={vid}
                       download
                       className="text-amber-400 hover:underline inline-flex items-center gap-1"
                     >
