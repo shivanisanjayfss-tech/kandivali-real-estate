@@ -23,9 +23,10 @@ export default function ProjectCard({ project, onOpenModal }: ProjectCardProps) 
       {/* Image Container */}
       <div className="relative h-64 w-full bg-slate-100 overflow-hidden">
         <Image
-          src={project.heroImage}
+          src={decodeURIComponent(project.heroImage)}
           alt={project.title}
           fill
+          unoptimized
           className="object-cover group-hover:scale-105 transition-transform duration-500"
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />

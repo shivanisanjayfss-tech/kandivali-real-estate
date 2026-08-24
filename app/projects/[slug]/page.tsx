@@ -88,9 +88,10 @@ export default function ProjectDetailPage() {
         {/* Hero Showcase */}
         <div className="relative h-80 sm:h-[420px] rounded-2xl overflow-hidden border border-slate-200 shadow-md">
           <Image
-            src={project.heroImage}
+            src={decodeURIComponent(project.heroImage)}
             alt={project.title}
             fill
+            unoptimized
             className="object-cover"
             priority
           />
@@ -113,9 +114,10 @@ export default function ProjectDetailPage() {
                   className="relative h-44 rounded-xl overflow-hidden border border-slate-200 shadow-sm cursor-pointer group bg-slate-100"
                 >
                   <Image
-                    src={img}
+                    src={decodeURIComponent(img)}
                     alt={`${project.title} photo ${idx + 1}`}
                     fill
+                    unoptimized
                     className="object-cover group-hover:scale-110 transition-transform duration-300"
                   />
                   <div className="absolute inset-0 bg-slate-900/20 group-hover:bg-slate-900/40 transition-colors flex items-center justify-center">
