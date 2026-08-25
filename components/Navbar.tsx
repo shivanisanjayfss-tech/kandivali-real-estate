@@ -44,9 +44,6 @@ export default function Navbar({ onOpenLeadModal }: NavbarProps) {
             <Link href="#projects" className="hover:text-amber-400 transition-colors">Projects</Link>
             <Link href="#cost-calculator" className="hover:text-amber-400 transition-colors">Cost Calculator</Link>
             <Link href="#about" className="hover:text-amber-400 transition-colors">Why Choose Us</Link>
-            <Link href="/admin" className="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-full border border-slate-700 text-amber-300 transition-colors">
-              Broker Portal
-            </Link>
           </nav>
 
           {/* Contact Action Buttons */}
@@ -84,7 +81,6 @@ export default function Navbar({ onOpenLeadModal }: NavbarProps) {
             <Link href="/" onClick={() => setMobileMenuOpen(false)}>Home</Link>
             <Link href="#projects" onClick={() => setMobileMenuOpen(false)}>Featured Projects</Link>
             <Link href="#cost-calculator" onClick={() => setMobileMenuOpen(false)}>Cost Calculator</Link>
-            <Link href="/admin" className="text-amber-400 font-semibold" onClick={() => setMobileMenuOpen(false)}>Broker Portal / CRM</Link>
           </div>
           <div className="pt-4 border-t border-slate-800 flex flex-col gap-2">
             <button
