@@ -99,7 +99,7 @@ Complete campaign playbook, ad copy bank, video reel scripts, and Meta Ads targe
 > Namaste! 🙏 Thank you for reaching out to **Kandivali Real Estate Hub**.
 > 
 > Here are the top available projects in Kandivali:
-> 1. **Godrej Tranquil** (Kandivali East - 1/2/3 BHK)
+> 1. **Godrej Reserve** (Kandivali East - 1/2/3 BHK)
 > 2. **Ruparel Palacio** (Kandivali West - 2/3 BHK)
 > 3. **Kalpataru Viento** (Thakur Village - 2/3 BHK)
 > 

@@ -43,8 +43,8 @@ export const BROKER_INFO = {
 export const KANDIVALI_PROJECTS: Project[] = [
   {
     id: "proj-godrej-reserve",
-    slug: "godrej-tranquil-kandivali-east",
-    title: "Godrej Reserve & Tranquil",
+    slug: "godrej-reserve-kandivali-east",
+    title: "Godrej Reserve",
     developer: "Godrej Properties Limited",
     location: "Lokhandwala Township, Kandivali East (Opp. Growel's Mall)",
     region: "Kandivali East",
