@@ -198,9 +198,9 @@ export const KANDIVALI_PROJECTS: Project[] = [
     slug: "uk-realty-western-corridor",
     title: "UK Realty Iconic Residences",
     developer: "UK Realty",
-    location: "Western Corridor / Goregaon-Kandivali West",
+    location: "Goregaon East, Mumbai (Surrounded by Aarey Greenery)",
     region: "Kandivali West",
-    subLocation: "Western Corridor",
+    subLocation: "Goregaon East Corridor",
     bhkOptions: ["1 BHK", "2 BHK"],
     startingPrice: "₹ 1.19 Cr*",
     priceValue: 119,
@@ -208,6 +208,7 @@ export const KANDIVALI_PROJECTS: Project[] = [
     possessionDate: "December 2027",
     reraId: BROKER_INFO.reraNumber, // A51700030731
     heroImage: "/property-assets/uk-realty/hero.jpg",
+    towerAvailability: "🔥 EARLY PRIORITY | EOI Window Opens 4th September 2026 (1 BHK ₹1 Lakh EOI | 2 BHK ₹2 Lakh EOI)",
     images: [
       "/property-assets/uk-realty/img-1.jpg",
       "/property-assets/uk-realty/img-2.jpg",
@@ -215,14 +216,23 @@ export const KANDIVALI_PROJECTS: Project[] = [
       "/property-assets/uk-realty/img-4.jpg"
     ],
     highlights: [
-      "Full-depth private decks with panoramic green forest views",
-      "Thoughtfully designed 1 & 2 BHK expansive residences",
-      "Limited Early Priority EOI Window open",
-      "Close to Metro 2A & SV Road arterial corridor"
+      "Goregaon East's Next Iconic Address - Premium Residential Development",
+      "Thoughtfully Designed Expansive 1 & 2 BHK Residences Surrounded by Aarey Greenery",
+      "Full-Depth Private Decks Facing Panoramic Aarey Forest Views",
+      "1 BHK (450+ sq.ft. Carpet) @ ₹ 1.19 Cr++ | 2 BHK (700+ sq.ft. Carpet) @ ₹ 1.69 Cr++",
+      "🔥 Early Priority EOI Opportunity Opens 4th September 2026 (1 BHK: ₹1 Lakh EOI | 2 BHK: ₹2 Lakh EOI)",
+      "Limited Priority Registrations Available to Secure Preferred Floor & Flat Configuration Before Official Launch"
     ],
-    amenities: ["Private Decks", "Rooftop Garden", "Fitness Center", "Co-working Lounge", "24/7 Security"],
+    amenities: [
+      "Private Decks Facing Aarey Forest",
+      "Rooftop Garden",
+      "Fitness Center",
+      "Co-working Lounge",
+      "24/7 Multi-tier Security"
+    ],
     floorPlans: [
-      { bhk: "1 BHK Deck Flat", area: "450 sq.ft.", price: "₹ 1.19 Cr*", image: "/property-assets/uk-realty/img-1.jpg" }
+      { bhk: "1 BHK Deck Residence", area: "450+ sq.ft.", price: "₹ 1.19 Cr*", image: "/property-assets/uk-realty/img-1.jpg" },
+      { bhk: "2 BHK Luxury Deck Residence", area: "700+ sq.ft.", price: "₹ 1.69 Cr*", image: "/property-assets/uk-realty/img-2.jpg" }
     ],
     isFeatured: true,
     isNewLaunch: true
