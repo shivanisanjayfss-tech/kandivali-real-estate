@@ -8,7 +8,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import LeadModal from '@/components/LeadModal';
 import { KANDIVALI_PROJECTS, BROKER_INFO } from '@/data/projects';
-import { MapPin, Building, Calendar, CheckCircle2, MessageSquare, Phone, ArrowLeft, ShieldCheck, Download, Video, Image as ImageIcon, FileText, Play } from 'lucide-react';
+import { MapPin, Building, Calendar, CheckCircle2, MessageSquare, Phone, ArrowLeft, ShieldCheck, Download, Video, Image as ImageIcon, FileText, Play, Sparkles } from 'lucide-react';
 
 export default function ProjectDetailPage() {
   const params = useParams();
@@ -57,10 +57,29 @@ export default function ProjectDetailPage() {
             <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900">
               {project.title}
             </h1>
-            <div className="flex items-center gap-1.5 text-slate-600 text-sm mt-2 font-medium">
-              <MapPin className="w-4 h-4 text-amber-600 flex-shrink-0" />
-              <span>{project.location}</span>
+            <div className="flex flex-wrap items-center gap-3 mt-2">
+              <div className="flex items-center gap-1.5 text-slate-600 text-sm font-medium">
+                <MapPin className="w-4 h-4 text-amber-600 flex-shrink-0" />
+                <span>{project.location}</span>
+              </div>
+              {project.googleMapsUrl && (
+                <a
+                  href={project.googleMapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs text-amber-700 bg-amber-50 hover:bg-amber-100 font-bold px-2.5 py-1 rounded-md border border-amber-200 transition-colors"
+                >
+                  <MapPin className="w-3 h-3 text-amber-600" />
+                  <span>View on Google Maps ↗</span>
+                </a>
+              )}
             </div>
+            {project.towerAvailability && (
+              <div className="mt-3 inline-flex items-center gap-2 bg-emerald-50 text-emerald-800 text-xs font-bold px-3 py-1.5 rounded-lg border border-emerald-200">
+                <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+                <span>{project.towerAvailability}</span>
+              </div>
+            )}
           </div>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">

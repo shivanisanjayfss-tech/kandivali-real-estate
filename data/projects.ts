@@ -27,6 +27,8 @@ export interface Project {
   brochureUrl?: string;
   isFeatured?: boolean;
   isNewLaunch?: boolean;
+  googleMapsUrl?: string;
+  towerAvailability?: string;
 }
 
 export const BROKER_INFO = {
@@ -56,6 +58,8 @@ export const KANDIVALI_PROJECTS: Project[] = [
     possessionDate: "June 2030",
     reraId: BROKER_INFO.reraNumber, // A51700030731
     heroImage: "/property-assets/godrej/hero.jpg",
+    googleMapsUrl: "https://maps.app.goo.gl/kg35KUF5umYuj8SE7",
+    towerAvailability: "Tower 1 & 2 Available for Sale (Q1 2026) | Tower 3, 4 & 5 Sold Out",
     images: [
       "/property-assets/godrej/img-1.jpg",
       "/property-assets/godrej/img-2.jpg",
@@ -77,16 +81,31 @@ export const KANDIVALI_PROJECTS: Project[] = [
       { title: "3 BHK Titan Jodi Option Plan", url: "/property-assets/godrej/titan-jodi-plan.pdf" }
     ],
     highlights: [
-      "18.6 Acres Freehold Land near Western Express Highway",
-      "5 Mins from Akurli Metro Station (Line 7) & Growel's Mall",
-      "Landmark G+51 Storey High-rise Towers with National Park views",
-      "57,000 sq. ft. Grand Clubhouse & 45+ Lifestyle Amenities",
-      "Zero Stamp Duty Offer Available"
+      "18.6 Acres Freehold Land Development near Western Express Highway (WEH)",
+      "Strategically Located Opposite Growel's Mall with Direct Access to WEH",
+      "Akurli Metro Station (5 Mins Walk) | Kandivali Railway Station (8 Mins Walk)",
+      "Landmark G+51 Storey High-Rise Towers (6 Towers Planned, 5 Launched)",
+      "Tower 1 & 2 Available for Sale (East-West Entry/Exit Layouts) | Tower 3, 4 & 5 Sold Out",
+      "57,000 sq. ft. Grand Clubhouse + 3.6 Acres Podium & 2.4 Acres 'Mother Earth' Greens (45+ Amenities)",
+      "All Residences with Balconies* + Custom Jodi Apartment Options Available",
+      "7 Levels of Surface Parking & Approx. 50% Open Spaces"
     ],
-    amenities: ["Swimming Pool", "Clubhouse", "Sky Lounge", "Gymnasium", "Kids Play Area", "Squash Court", "EV Charging"],
+    amenities: [
+      "57,000 sq. ft. Grand Clubhouse",
+      "3.6 Acres Podium Amenities",
+      "2.4 Acres Mother Earth Greens",
+      "45+ Lifestyle Amenities",
+      "All Residences with Balconies*",
+      "Jodi Options Available",
+      "7 Levels Surface Parking",
+      "50% Open Spaces",
+      "Swimming Pool",
+      "Sky Lounge",
+      "Gymnasium"
+    ],
     floorPlans: [
-      { bhk: "3 BHK Grand", area: "1470 sq.ft.", price: "₹ 5.95 Cr*", image: "/property-assets/godrej/img-1.jpg" },
-      { bhk: "4 BHK Royal Titan", area: "2000+ sq.ft.", price: "₹ 7.95 Cr*", image: "/property-assets/godrej/img-2.jpg" }
+      { bhk: "3 BHK Premium", area: "1470 sq.ft.", price: "₹ 5.95 Cr*", image: "/property-assets/godrej/img-1.jpg" },
+      { bhk: "4 BHK Royal Suite", area: "2000+ sq.ft.", price: "₹ 7.95 Cr*", image: "/property-assets/godrej/img-2.jpg" }
     ],
     isFeatured: true,
     isNewLaunch: true
