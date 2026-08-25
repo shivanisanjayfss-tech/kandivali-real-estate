@@ -125,6 +125,7 @@ export const KANDIVALI_PROJECTS: Project[] = [
     possessionDate: "June 2031",
     reraId: BROKER_INFO.reraNumber, // A51700030731
     heroImage: "/property-assets/mahindra/hero.jpg",
+    towerAvailability: "🏗️ Construction in Full Swing | Home of Positive Energy (G+6+33 Towers)",
     images: [
       "/property-assets/mahindra/img-1.jpg",
       "/property-assets/mahindra/img-2.jpg",
@@ -143,16 +144,31 @@ export const KANDIVALI_PROJECTS: Project[] = [
       "/property-assets/mahindra/video-1.mp4"
     ],
     highlights: [
-      "10 Acres Freehold Land | Iconic G+6+33 Luxury Towers",
-      "3.5 Acres Lush Greens & 28,000 sq.ft. Biophilic Clubhouse",
-      "Infinity Pool with colonnade pathway",
-      "Construction in full swing | Home of Positive Energy",
-      "All-Inclusive Pricing & Flexi Payment Options"
+      "10 Acres Freehold Land Development with Iconic G+6+33 Luxury Towers",
+      "Home of Positive Energy - Construction in Full Swing (RERA Possession: June 2031)",
+      "~3.5 Acres of Lush Greens & 1.6 Acres Landscaped Podium Views",
+      "28,000 sq.ft. Biophilic-Roof Clubhouse & Infinity Pool with Colonnade Pathway",
+      "All-Inclusive Pricing & Flexi Payment Options Across 1, 2, 3 & 4 BHK Residences"
     ],
-    amenities: ["Biophilic Clubhouse", "Infinity Pool", "Landscaped Podium", "Gymnasium", "Kids Play Area"],
+    amenities: [
+      "28,000 sq.ft. Biophilic Clubhouse",
+      "3.5 Acres Lush Greens",
+      "1.6 Acres Landscaped Podium",
+      "Infinity Pool with Colonnade Pathway",
+      "Iconic G+6+33 Towers",
+      "Gymnasium",
+      "Kids Play Area"
+    ],
     floorPlans: [
       { bhk: "1 BHK Compact", area: "432 sq.ft.", price: "₹ 1.46 Cr*", image: "/property-assets/mahindra/img-1.jpg" },
-      { bhk: "2 BHK Luxury", area: "600 sq.ft.", price: "₹ 2.12 Cr*", image: "/property-assets/mahindra/img-4.jpg" }
+      { bhk: "2 BHK Smart", area: "600 sq.ft.", price: "₹ 2.12 Cr*", image: "/property-assets/mahindra/img-2.jpg" },
+      { bhk: "2 BHK Prime", area: "653 sq.ft.", price: "₹ 2.25 Cr*", image: "/property-assets/mahindra/img-3.jpg" },
+      { bhk: "2 BHK Grand", area: "773 sq.ft.", price: "₹ 2.66 Cr*", image: "/property-assets/mahindra/img-4.jpg" },
+      { bhk: "2 BHK Royal", area: "806 sq.ft.", price: "₹ 2.79 Cr*", image: "/property-assets/mahindra/img-5.jpg" },
+      { bhk: "2 BHK Suite", area: "813 sq.ft.", price: "₹ 2.82 Cr*", image: "/property-assets/mahindra/img-6.jpg" },
+      { bhk: "3 BHK Luxury", area: "934 sq.ft.", price: "₹ 3.26 Cr*", image: "/property-assets/mahindra/img-7.jpg" },
+      { bhk: "3 BHK Grand Suite", area: "1061 sq.ft.", price: "₹ 3.68 Cr*", image: "/property-assets/mahindra/img-8.jpg" },
+      { bhk: "4 BHK Presidential Suite", area: "1624 sq.ft.", price: "₹ 5.64 Cr*", image: "/property-assets/mahindra/img-9.jpg" }
     ],
     isFeatured: true,
     isNewLaunch: true
@@ -172,6 +188,7 @@ export const KANDIVALI_PROJECTS: Project[] = [
     possessionDate: "December 2028",
     reraId: BROKER_INFO.reraNumber, // A51700030731
     heroImage: "/property-assets/shapoorji/hero.jpg",
+    towerAvailability: "🔥 New Pre-Launch Priority Booking | Exclusive 3 BHK Tower (Carpet 1320 - 1600 sq.ft @ ₹ 33,000/sq.ft++)",
     images: [
       "/property-assets/shapoorji/img-1.jpg"
     ],
@@ -180,15 +197,27 @@ export const KANDIVALI_PROJECTS: Project[] = [
       { title: "SPRE Kandivali Opportunity Document (Rev)", url: "/property-assets/shapoorji/opportunity-doc.pdf" }
     ],
     highlights: [
-      "Rare high-rise sanctuary in heart of Thakur Village",
-      "Two dedicated towers of exclusive 3 & 4 BHK residences",
-      "9 Floors Grand Podium & 2 Amenity Floors (50+ Amenities)",
-      "Excellent connectivity to Metro, Highway, Schools & Malls",
-      "Pre-Launch EOI Priority Booking Open"
+      "Shapoorji Pallonji Flagship Address in Heart of Thakur Village, Kandivali East",
+      "Crafted as a Rare High-Rise Sanctuary with Private Discreet Arrivals for Like-Minded Residents",
+      "Project Configuration: 1 Dedicated Exclusive Tower of 3 BHK Residences (Carpet 1320 to 1600 sq.ft)",
+      "Pre-Launch Rate: ₹ 33,000/sq.ft.++ (Starting ₹ 4.35 Cr* Onwards)",
+      "9 Floors Grand Podium + 2 Dedicated Amenity Floors with 50+ Premium Lifestyle Amenities",
+      "Excellent Connectivity - Close to Metro Station, WEH Highway, Top Schools, Malls & Hospitals",
+      "Ideal Investment & End-Use Opportunity for Early Buyers"
     ],
-    amenities: ["Grand Podium", "Sky Lounge", "Infinity Edge Pool", "Banquet Hall", "Tennis Court", "Mini Theatre"],
+    amenities: [
+      "9 Floors Grand Podium",
+      "2 Dedicated Amenity Floors",
+      "50+ Premium Lifestyle Amenities",
+      "Private Discreet Arrivals",
+      "Infinity Edge Pool",
+      "Sky Lounge",
+      "Banquet Hall",
+      "Tennis Court",
+      "Mini Theatre"
+    ],
     floorPlans: [
-      { bhk: "3 BHK Exclusive", area: "1320 sq.ft.", price: "₹ 4.35 Cr*", image: "/property-assets/shapoorji/img-1.jpg" }
+      { bhk: "3 BHK Grand Sanctuary", area: "1320 - 1600 sq.ft.", price: "₹ 4.35 Cr* (₹ 33,000/sq.ft.++)", image: "/property-assets/shapoorji/img-1.jpg" }
     ],
     isFeatured: true,
     isNewLaunch: true
