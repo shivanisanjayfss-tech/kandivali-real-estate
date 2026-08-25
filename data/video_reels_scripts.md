@@ -16,7 +16,7 @@ Complete scene-by-scene video scripts, visual shot lists, text overlays, and AI 
 | **0:00 - 0:05** | Grand entrance into living room with warm chandelier lighting & spacious sofa set | 📍 Kandivali West (Mahavir Nagar)<br>✨ Luxury 2 BHK Sample Flat | *"Kya aap Kandivali West me 2 BHK dhund rahe hain? Dekhiye ye lavish sample flat!"* |
 | **0:05 - 0:12** | Fast transition to master bedroom with wooden flooring & floor-to-ceiling glass window | 🛏️ Spacious Master Bedroom<br>🌇 Skydeck Views | *"High-rise tower with panoramic city views, walk to Metro Line 2A aur Jain Derasar nearby."* |
 | **0:12 - 0:20** | Shot of modular kitchen with granite platform + modern luxury bathroom fittings | 🍳 Modular Kitchen<br>🏊 30+ Lifestyle Amenities | *"30+ luxury amenities like infinity pool, rooftop lounge, aur automated car parking."* |
-| **0:20 - 0:30** | Closing shot showing exterior tower render with special offer badge + CTA | 🎁 0% Stamp Duty Offer<br>🚫 0% Brokerage<br>📲 Tap Below for Free Site Visit Cab | *"Zero Stamp Duty scheme aur 0% Brokerage ke sath! Niche link par click karke aaj hi VIP Site Visit book karein!"* |
+| **0:20 - 0:30** | Closing shot showing exterior tower render with special offer badge + CTA | 🎁 Direct Developer Offer<br>🚫 0% Brokerage<br>📲 Tap Below for Free Site Visit Cab | *"Direct Developer offer aur 0% Brokerage ke sath! Niche link par click karke aaj hi VIP Site Visit book karein!"* |
 
 ---
 

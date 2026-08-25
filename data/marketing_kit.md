@@ -44,7 +44,7 @@ Complete campaign playbook, ad copy bank, video reel scripts, and Meta Ads targe
   Enjoy lush National Park views and unmatched connectivity to WEH & Metro 7.
 
   🌟 Special Perks:
-  ✅ Zero Stamp Duty Offer (Limited Period)
+  ✅ Direct Developer Offer & 0% Brokerage
   ✅ Compliments Free Door-to-Door Site Visit Cab
   ✅ 0% Brokerage | Instant Bank Loan Approval
 
@@ -73,7 +73,7 @@ Complete campaign playbook, ad copy bank, video reel scripts, and Meta Ads targe
   *(Scene shifts to spacious balcony with sunset view)*
   *"Mahavir Nagar ke heart me Naya Launch Tower! Jahan se Metro Station aur Jain Derasar walking distance par hai."*
   *(Scene shifts to modular kitchen & master bedroom)*
-  *"Zero Stamp Duty Scheme aur 0% Brokerage ke saath. Site visit ke liye niche link par click karein ya DM karein!"*
+  *"Direct Developer All-Inclusive Pricing aur 0% Brokerage ke saath. Site visit ke liye niche link par click karein ya DM karein!"*
 * **On-Screen Text Overlay**: 
   - 📍 Kandivali West (Mahavir Nagar)
   - 🛋️ 2 BHK Luxury Sample Flat
