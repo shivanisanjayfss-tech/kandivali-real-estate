@@ -4,7 +4,7 @@ import { KANDIVALI_PROJECTS, BROKER_INFO } from '@/data/projects';
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { projectId, customTitle, customLocation, customPricing, customBHK, customHighlights, tone } = body;
+    const { projectId, customTitle, customLocation, customPricing, customBHK, customHighlights } = body;
 
     let project = KANDIVALI_PROJECTS.find((p) => p.id === projectId);
 
@@ -15,6 +15,9 @@ export async function POST(req: NextRequest) {
     const highlights = project ? project.highlights : (customHighlights ? customHighlights.split('\n') : ['Prime Location', 'Luxury Amenities', '0% Brokerage']);
     const developer = project ? project.developer : 'Top Developer';
     const siteUrl = project ? `https://kandivali-real-estate.vercel.app/projects/${project.slug}` : 'https://kandivali-real-estate.vercel.app';
+    const videos = project?.videos || [];
+    const images = project?.images || [];
+    const heroImage = project?.heroImage || '';
 
     // Generate AI Reel & Ad Script Playbook
     const reelScript = {
@@ -22,6 +25,9 @@ export async function POST(req: NextRequest) {
       duration: '30 Seconds (9:16 Vertical format)',
       targetAudience: 'Homebuyers, Family Upgraders & Investors looking in Mumbai Western Suburbs',
       musicSuggestion: 'Upbeat luxury synth beat / Chill trending piano (Audio with ↗️ upward arrow icon)',
+      videos: videos,
+      images: images,
+      heroImage: heroImage,
       scenes: [
         {
           timing: '0:00 - 0:05',

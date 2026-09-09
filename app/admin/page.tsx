@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Building2, Users, Phone, MessageSquare, Download, Filter, Search, ArrowLeft, RefreshCw, CheckCircle2, Clock, Sparkles, Video, Copy, Check, Share2, FileText } from 'lucide-react';
+import { Building2, Users, Phone, MessageSquare, Download, Filter, Search, ArrowLeft, RefreshCw, CheckCircle2, Clock, Sparkles, Video, Copy, Check, Share2, FileText, Play } from 'lucide-react';
 import { BROKER_INFO, KANDIVALI_PROJECTS } from '@/data/projects';
 
 interface Lead {
@@ -362,7 +362,7 @@ export default function AdminDashboard() {
                 <div>
                   <h2 className="text-xl font-extrabold text-white">AI Video Reels & Meta Ad Script Engine</h2>
                   <p className="text-xs text-slate-400 mt-0.5">
-                    Generate high-converting 30-sec Instagram Reel scripts, Facebook Paid Ad Copies & WhatsApp broadcasts in 1 click!
+                    Generate high-converting 30-sec Instagram Reel scripts, watch sample flat video walkthroughs & copy ad text in 1 click!
                   </p>
                 </div>
               </div>
@@ -458,6 +458,39 @@ export default function AdminDashboard() {
                 {aiOutput ? (
                   <div className="space-y-6">
                     
+                    {/* SECTION 0: OFFICIAL MP4 VIDEO WALKTHROUGHS */}
+                    {aiOutput.reelScript.videos && aiOutput.reelScript.videos.length > 0 && (
+                      <div className="bg-slate-900 border border-slate-800 p-5 rounded-2xl space-y-4">
+                        <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
+                          <Video className="w-5 h-5 text-emerald-400" />
+                          <h3 className="font-bold text-white text-sm">
+                            📹 Official Sample Flat Video Walkthroughs ({aiOutput.reelScript.videos.length})
+                          </h3>
+                        </div>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                          {aiOutput.reelScript.videos.map((vid: string, idx: number) => (
+                            <div key={idx} className="bg-slate-950 p-3 rounded-xl border border-slate-800 space-y-2">
+                              <video
+                                src={vid}
+                                controls
+                                className="w-full aspect-video rounded-lg object-cover bg-black"
+                              />
+                              <div className="flex items-center justify-between">
+                                <span className="text-xs font-bold text-slate-200">Clip {idx + 1} Walkthrough</span>
+                                <a
+                                  href={vid}
+                                  download
+                                  className="inline-flex items-center gap-1 bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold px-2.5 py-1 rounded-md transition-colors"
+                                >
+                                  <Download className="w-3 h-3" /> Download MP4
+                                </a>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
                     {/* SECTION 1: 30-SEC REEL PLAYBOOK */}
                     <div className="bg-slate-900 border border-slate-800 p-5 rounded-2xl space-y-4">
                       <div className="flex items-center justify-between border-b border-slate-800 pb-3">
